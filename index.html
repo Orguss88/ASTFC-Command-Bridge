@@ -83,7 +83,7 @@
 <main id="main">
   <section class="hero">
     <div>
-      <div class="chip" role="note"><span aria-hidden="true">▲</span> EARLY TEST BUILD</div>
+      <div class="chip" role="note"><span aria-hidden="true">▲</span> EARLY TEST BUILD · v0.1.0</div>
       <h1>Fly Star Citizen with your voice.</h1>
       <p class="lead"><b>Voice command for Star Citizen.</b> Say “landing gear”, “request landing” or “engage quantum”, and ASTFC Command Bridge presses the key for you.
         Speech recognition runs offline on your PC; nothing you say is sent anywhere.</p>
@@ -104,20 +104,30 @@
     </figure>
   </section>
 
+  <h2>New in 0.1.0</h2>
+  <div class="grid">
+    <div class="card"><h3>REGENT, the first personality</h3><p>A calm, dry-witted ship AI with short replies that only say what the app knows: “Landing Gear Toggle sent, sir.” Choose it in Settings › Voice › Personality, and type your own title in <b>What the AI calls you</b>. <b>Plain</b> keeps the old short lines.</p></div>
+    <div class="card"><h3>Natural voice (optional)</h3><p>With the free Kokoro add-on, REGENT speaks with a natural British voice instead of the Windows voice. Double-click <b>Install Kokoro voice.bat</b> in the app's folder (about 180 MB download, no admin rights), then restart. It runs on the CPU only, never your graphics card.</p></div>
+    <div class="card"><h3>Quiet mode</h3><p>Only questions and “nothing happened” warnings are spoken (not sent, no key, key press failed, microphone lost). Good for combat or streaming. Settings › Voice.</p></div>
+    <div class="card"><h3>Quick Reference tab</h3><p>The ASTFC control sheets (keyboard + mouse, Xbox, DualShock 4, generic gamepad) inside the app, with <b>Open in another app</b> for printing. Settings is now <kbd>Ctrl</kbd>+<kbd>7</kbd>, About <kbd>Ctrl</kbd>+<kbd>8</kbd>.</p></div>
+  </div>
+  <p class="meta">Already have an earlier version? Close the app and run the new Setup.exe: it updates in place and keeps your settings and command edits.
+    <a href="https://github.com/Orguss88/ASTFC-Command-Bridge/releases/tag/v0.1.0">Full 0.1.0 release notes</a>.</p>
+
   <h2>Before you start</h2>
   <ol class="steps">
     <li><b>Run <code>ASTFC-Command-Bridge-Setup.exe</code></b> once it has downloaded. It installs for your account only and adds <b>ASTFC Command Bridge</b> to the Start menu. (Prefer no install? Get the <b>portable zip</b> from the release notes page instead, extract the whole folder, and run the .exe inside.)</li>
     <li><b>Windows may say it protected your PC</b> because the app isn't signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</li>
     <li><b>Check your microphone.</b> The app uses your Windows default mic. If nothing is heard, see Windows Settings › Privacy &amp; security › Microphone, and Settings › System › Sound.</li>
     <li><b>Offline speech needs English installed in Windows:</b> Settings › Time &amp; language › Speech.</li>
-    <li><b>It starts in simulation:</b> it shows what it heard but presses no keys. When you're ready, turn on <b>Live keys</b> in Settings. Keys only go to Star Citizen while its window is in front.</li>
+    <li><b>It starts in simulation:</b> it shows what it heard but presses no keys. When you're ready, click the <b>SIMULATION</b> switch at the top of the window (or press <kbd>Ctrl</kbd>+<kbd>K</kbd>) so it shows <b>LIVE KEYS</b>. <kbd>Scroll Lock</kbd> turns listening on and off (change it, or use push-to-talk, in Settings). Keys only go to Star Citizen while its window is in front.</li>
   </ol>
 
   <h2>What it does</h2>
   <div class="grid">
     <div class="card"><h3>71 voice commands</h3><p>Ship power, gear, ATC, quantum, scanning, mining and salvage modes, power triangle and more. Star Citizen 4.10.2 default keys; change any key or phrase in the app.</p></div>
     <div class="card"><h3>Safety checks</h3><p>“Confirm mode.” before quantum and scan, “Are you sure?” before self destruct or quitting, and “Command not bound.” when a command has no key.</p></div>
-    <div class="card"><h3>Private and offline</h3><p>Uses the speech recognizer built into Windows. No account, no cloud, no internet needed to run.</p></div>
+    <div class="card"><h3>Private and offline</h3><p>Uses the speech recognizer built into Windows. No account, no cloud, no internet needed to run. The optional natural voice also runs on your PC.</p></div>
   </div>
 
   <h2>Made to be readable</h2>
