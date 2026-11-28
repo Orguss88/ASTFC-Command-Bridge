@@ -1,12 +1,12 @@
-ASTFC Command Bridge — Commands 0.0.3
+ASTFC Command Bridge — Commands 0.1.0
 Star Citizen 4.10.2 LIVE · keyboard + mouse default keybinds
 
 HOW TO USE
   1. Start the app. It begins in SIMULATION: it shows what it heard but presses nothing.
      Scroll Lock turns listening on and off (change the key or use push-to-talk in Settings).
   2. Say a phrase below and watch the dashboard. Try a few before going live.
-  3. To fly with it: Settings > Game input > Live keys. Keys only go to Star Citizen
-     while its window is in front.
+  3. To fly with it: click the SIMULATION switch at the top of the window (or Ctrl+K) so it
+     shows LIVE KEYS. Keys only go to Star Citizen while its window is in front.
   4. If you changed a keybind in game, change it in the app too (Voice Commands > Edit).
 
 SAFETY WORDS
