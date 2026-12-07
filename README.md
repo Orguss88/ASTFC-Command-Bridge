@@ -21,11 +21,12 @@ Voice command for Star Citizen: offline voice commands, by the **Astral Frontier
 2. Windows may warn that the app is unrecognised (it isn't signed yet): **More info → Run anyway**.
 3. The app uses your **Windows default microphone** (Settings › System › Sound; Privacy & security › Microphone).
 4. Offline speech needs **English** in Windows: Settings › Time & language › Speech.
-5. It starts in **simulation**: nothing is pressed until you turn on **Live keys** in Settings, and keys only go to Star Citizen while its window is in front.
+5. It starts in **simulation**: nothing is pressed until you click the **SIMULATION** switch at the top of the window (or `Ctrl+K`) so it shows **LIVE KEYS**, and keys only go to Star Citizen while its window is in front.
+6. The dashboard's **Systems check** shows whether speech recognition, the microphone, natural voices and Star Citizen are ready.
 
 ## Accessibility
 
-- Two themes, **ASTFC Standard** and **High Contrast**, both safe for red-green colour blindness (`Ctrl+T`).
+- Three themes, **ASTFC Standard**, **High Contrast** and **Maximum Contrast**, all safe for red-green colour blindness (`Ctrl+T` switches Standard / High Contrast).
 - Every status shows an **icon and a word** (✓ SUCCESS, ▲ WARNING, ✕ FAILED), never colour alone.
 - Text size 100-150 % (`Ctrl` + `+`/`−`), compact or comfortable layout, full keyboard use.
 

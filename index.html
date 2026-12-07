@@ -83,7 +83,7 @@
 <main id="main">
   <section class="hero">
     <div>
-      <div class="chip" role="note"><span aria-hidden="true">▲</span> EARLY TEST BUILD · v0.1.0</div>
+      <div class="chip" role="note"><span aria-hidden="true">▲</span> EARLY TEST BUILD · v0.1.1</div>
       <h1>Fly Star Citizen with your voice.</h1>
       <p class="lead"><b>Voice command for Star Citizen.</b> Say “landing gear”, “request landing” or “engage quantum”, and ASTFC Command Bridge presses the key for you.
         Speech recognition runs offline on your PC; nothing you say is sent anywhere.</p>
@@ -99,20 +99,21 @@
     </div>
     <figure>
       <img id="shot" src="assets/dashboard-standard.png" width="1280" height="900"
-           alt="The ASTFC Command Bridge dashboard: a listening indicator, the last command heard and the key it pressed, and recent activity with SUCCESS and WARNING labels.">
+           alt="The ASTFC Command Bridge dashboard: a Systems check reading ALL CLEAR (speech recognition listening, microphone OK, natural voices ready, ROOK speaking with his own voice, Star Citizen not running), a listening indicator, and the last command heard with the key it would press.">
       <figcaption id="shot-caption">The dashboard in the ASTFC Standard theme.</figcaption>
     </figure>
   </section>
 
-  <h2>New in 0.1.0</h2>
+  <h2>New in 0.1.1</h2>
   <div class="grid">
-    <div class="card"><h3>REGENT, the first personality</h3><p>A calm, dry-witted ship AI with short replies that only say what the app knows: “Landing Gear Toggle sent, sir.” Choose it in Settings › Voice › Personality, and type your own title in <b>What the AI calls you</b>. <b>Plain</b> keeps the old short lines.</p></div>
-    <div class="card"><h3>Natural voice (optional)</h3><p>With the free Kokoro add-on, REGENT speaks with a natural British voice instead of the Windows voice. Double-click <b>Install Kokoro voice.bat</b> in the app's folder (about 180 MB download, no admin rights), then restart. It runs on the CPU only, never your graphics card.</p></div>
-    <div class="card"><h3>Quiet mode</h3><p>Only questions and “nothing happened” warnings are spoken (not sent, no key, key press failed, microphone lost). Good for combat or streaming. Settings › Voice.</p></div>
-    <div class="card"><h3>Quick Reference tab</h3><p>The ASTFC control sheets (keyboard + mouse, Xbox, DualShock 4, generic gamepad) inside the app, with <b>Open in another app</b> for printing. Settings is now <kbd>Ctrl</kbd>+<kbd>7</kbd>, About <kbd>Ctrl</kbd>+<kbd>8</kbd>.</p></div>
+    <div class="card"><h3>NOVA and ROOK join REGENT</h3><p>Two new personalities: <b>NOVA</b>, quick and analytical (“On it. Landing Gear sent.”), and <b>ROOK</b>, a sarcastic co-pilot (“Landing Gear sent. Bold choice.”). Each has its own natural voice with the optional add-on. Settings › Voice › Personality; switch any time.</p></div>
+    <div class="card"><h3>Systems check</h3><p>The dashboard now checks speech recognition, your microphone, natural voices, your personality's voice and Star Citizen every time the app starts. Each line has an icon and a word, and anything wrong says what to do.</p></div>
+    <div class="card"><h3>Natural voices, made easier</h3><p><b>Install natural voices…</b>, <b>Retry</b> and <b>Details…</b> are now in Settings › Voice. If they say “Access is denied”, double-click <b>Fix natural voices.bat</b> in the app's folder once. The voices run on the CPU only, never your graphics card.</p></div>
+    <div class="card"><h3>Blueprints tab</h3><p>The crafting blueprints you own, read from Star Citizen's own logs on your PC. Add older ones by hand or paste a list. Settings is now <kbd>Ctrl</kbd>+<kbd>8</kbd>, About <kbd>Ctrl</kbd>+<kbd>9</kbd>.</p></div>
   </div>
-  <p class="meta">Already have an earlier version? Close the app and run the new Setup.exe: it updates in place and keeps your settings and command edits.
-    <a href="https://github.com/Orguss88/ASTFC-Command-Bridge/releases/tag/v0.1.0">Full 0.1.0 release notes</a>.</p>
+  <p class="meta"><b>Known issues:</b> “thrusters on” isn't recognized yet, so say “engines on”. Typing or background noise can trigger short commands; push-to-talk (Settings › Listening) avoids that.<br>
+    Already have an earlier version? Close the app and run the new Setup.exe: it updates in place and keeps your settings and command edits.
+    <a href="https://github.com/Orguss88/ASTFC-Command-Bridge/releases/tag/v0.1.1">Full 0.1.1 release notes</a>.</p>
 
   <h2>Before you start</h2>
   <ol class="steps">
@@ -132,7 +133,7 @@
 
   <h2>Made to be readable</h2>
   <div class="grid">
-    <div class="card"><h3>Two themes, both colour-blind safe</h3><p>ASTFC Standard and High Contrast. No red-versus-green anywhere. Switch with <kbd>Ctrl</kbd>+<kbd>T</kbd>.</p></div>
+    <div class="card"><h3>Three themes, all colour-blind safe</h3><p>ASTFC Standard, High Contrast and Maximum Contrast. No red-versus-green anywhere. <kbd>Ctrl</kbd>+<kbd>T</kbd> switches between Standard and High Contrast.</p></div>
     <div class="card"><h3>Never colour alone</h3><p>Every status shows an icon and a word as well as a colour:</p>
       <div class="status" aria-label="Status examples">
         <span style="color:var(--success)">✓ SUCCESS</span><span style="color:var(--warning)">▲ WARNING</span><span style="color:var(--info)">ⓘ INFO</span>
