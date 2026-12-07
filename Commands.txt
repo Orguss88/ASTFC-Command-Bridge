@@ -1,4 +1,4 @@
-ASTFC Command Bridge — Commands 0.1.0
+ASTFC Command Bridge — Commands 0.1.1
 Star Citizen 4.10.2 LIVE · keyboard + mouse default keybinds
 
 HOW TO USE
