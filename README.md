@@ -24,6 +24,10 @@ Voice command for Star Citizen: offline voice commands, by the **Astral Frontier
 5. It starts in **simulation**: nothing is pressed until you click the **SIMULATION** switch at the top of the window (or `Ctrl+K`) so it shows **LIVE KEYS**, and keys only go to Star Citizen while its window is in front.
 6. The dashboard's **Systems check** shows whether speech recognition, the microphone, natural voices and Star Citizen are ready.
 
+**Please read:** RSI hasn't approved third-party tools like this one, and Star Citizen's Terms of Service
+forbid "macro" software. Command Bridge presses one key per command (no chains). Simulation never touches the
+game; turning on live keys is your own decision, at your own risk.
+
 ## Accessibility
 
 - Three themes, **ASTFC Standard**, **High Contrast** and **Maximum Contrast**, all safe for red-green colour blindness (`Ctrl+T` switches Standard / High Contrast).
